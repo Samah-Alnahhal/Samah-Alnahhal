@@ -43,7 +43,7 @@ I'm a Multimedia student at the University of Palestine, expected to graduate in
 ### PharmaConnect Gaza
 Healthcare UI/UX design, interactive prototyping, and React Native mobile app implementation.
 
-[Behance Case Study](https://www.behance.net/gallery/260126883/PharmaConnect-Gaza-Healthcare-UIUX-Mobile-App) | [GitHub Repository](https://github.com/Samah-Alnahhal/PharmaConnect-Gaza)
+[Behance Case Study](https://www.behance.net/gallery/260126883/PharmaConnect-Gaza-Healthcare-UIUX-Mobile-App)
 
 ### Hear & Heal
 Arabic mental health mobile app UI/UX design and interactive Figma prototype.
@@ -58,3 +58,4 @@ Independent AI-assisted animation and digital storytelling project.
 
 - [LinkedIn](https://www.linkedin.com/in/samah-alnahhal/)
 - [Behance Portfolio](https://www.behance.net/samahalnahhal1)
+
